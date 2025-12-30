@@ -1,0 +1,11 @@
+23:59:15.165 [main] DEBUG com.zhilyuk.task2.composite.TextComposite - TextComponent 'o' added
+23:59:15.165 [main] DEBUG com.zhilyuk.task2.composite.TextComposite - TextComponent 'o' added
+23:59:15.165 [main] DEBUG com.zhilyuk.task2.composite.TextComposite - TextComponent 'k' added
+23:59:15.165 [main] DEBUG com.zhilyuk.task2.composite.TextComposite - TextComponent 'i' added
+23:59:15.165 [main] DEBUG com.zhilyuk.task2.composite.TextComposite - TextComponent 'n' added
+23:59:15.165 [main] DEBUG com.zhilyuk.task2.composite.TextComposite - TextComponent 'g' added
+23:59:15.165 [main] INFO  com.zhilyuk.task2.parser.TextParserChar - Text parsed into '7' chars
+23:59:15.165 [main] DEBUG com.zhilyuk.task2.composite.TextComposite - TextComponent 'looking' added
+23:59:15.165 [main] INFO  com.zhilyuk.task2.parser.TextParserWord - Text parsed into '1' words
+23:59:15.165 [main] DEBUG com.zhilyuk.task2.composite.TextComposite - TextComponent 'looking' added
+23:59:15.165 [main] DEBUG com.zhilyuk.task2.parser.TextParserWord - Start parsing text into words

@@ -1,0 +1,11 @@
+23:48:56.921 [main] DEBUG com.zhilyuk.task2.composite.TextComposite - TextComponent 'l' added
+23:48:56.928 [main] DEBUG com.zhilyuk.task2.composite.TextComposite - TextComponent 'a' added
+23:48:56.928 [main] DEBUG com.zhilyuk.task2.composite.TextComposite - TextComponent 'y' added
+23:48:56.928 [main] DEBUG com.zhilyuk.task2.composite.TextComposite - TextComponent 'o' added
+23:48:56.928 [main] DEBUG com.zhilyuk.task2.composite.TextComposite - TextComponent 'u' added
+23:48:56.928 [main] DEBUG com.zhilyuk.task2.composite.TextComposite - TextComponent 't' added
+23:48:56.928 [main] INFO  com.zhilyuk.task2.parser.TextParserChar - Text parsed into '6' chars
+23:48:56.928 [main] DEBUG com.zhilyuk.task2.composite.TextComposite - TextComponent 'layout' added
+23:48:56.928 [main] INFO  com.zhilyuk.task2.parser.TextParserWord - Text parsed into '1' words
+23:48:56.928 [main] DEBUG com.zhilyuk.task2.composite.TextComposite - TextComponent 'layout' added
+23:48:56.928 [main] INFO  com.zhilyuk.task2.parser.TextParserLexeme - Text parsed into '1' lexemes

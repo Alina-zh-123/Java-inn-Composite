@@ -10,6 +10,8 @@ public class TextComposite implements TextComponent {
     private static final Logger logger = LogManager.getLogger();
     private final List<TextComponent> textComposite = new ArrayList<>();
     private final TextType textType;
+    private static final String ARTICLE_DELIMITER = "\n+";
+    private static final String SENTENCE_DELIMITER = " ";
 
     public TextComposite(TextType textType) {
         this.textType = textType;
@@ -40,11 +42,11 @@ public class TextComposite implements TextComponent {
         StringBuilder sb = new StringBuilder();
         for (TextComponent textComponent : textComposite) {
             sb.append(textComponent.toString());
-            if (textType == TextType.ARTICLE) {
-                sb.append('\t');
+            if (textType == TextType.PARAGRAPH) {
+                sb.append(ARTICLE_DELIMITER);
             }
             else if (textType == TextType.SENTENCE) {
-                sb.append(' ');
+                sb.append(SENTENCE_DELIMITER);
             }
         }
         return sb.toString();

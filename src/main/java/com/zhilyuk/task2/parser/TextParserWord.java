@@ -1,18 +1,14 @@
-package com.zhilyuk.task2.parser.impl;
+package com.zhilyuk.task2.parser;
 
 import com.zhilyuk.task2.composite.TextComposite;
 import com.zhilyuk.task2.composite.TextType;
-import com.zhilyuk.task2.parser.TextParser;
 import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 
-import java.util.Arrays;
-import java.util.List;
-
-public class TextParserWordImpl implements TextParser {
+public class TextParserWord extends AbstractTextParser {
     private static final Logger logger = LogManager.getLogger();
-    private final TextParser successor = new TextParserCharImpl();
-    private static final String WORD_REGEX = "[\\s;,.!?]+";
+    private final AbstractTextParser successor = new TextParserChar();
+    private static final String WORD_REGEX = "(?<=[\\s;,.!?])\\s+";
 
     @Override
     public TextComposite textParse(String text) {

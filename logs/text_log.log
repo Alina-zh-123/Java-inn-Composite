@@ -1,0 +1,8 @@
+23:59:15.213 [main] DEBUG com.zhilyuk.task2.composite.TextComposite - TextComponent 'Bye.' added
+23:59:15.213 [main] INFO  com.zhilyuk.task2.parser.TextParserWord - Text parsed into '1' words
+23:59:15.213 [main] DEBUG com.zhilyuk.task2.composite.TextComposite - TextComponent 'Bye.' added
+23:59:15.213 [main] INFO  com.zhilyuk.task2.parser.TextParserLexeme - Text parsed into '2' lexemes
+23:59:15.213 [main] DEBUG com.zhilyuk.task2.composite.TextComposite - TextComponent 'Bye.' added
+23:59:15.213 [main] INFO  com.zhilyuk.task2.parser.TextParserSentence - Text parsed into '1' sentences
+23:59:15.213 [main] DEBUG com.zhilyuk.task2.composite.TextComposite - TextComponent 'Bye. ' added
+23:59:15.213 [main] INFO  zhilyuk.task2.parser.impl.TextParserParagraph - Text parsed into '11' paragraphs

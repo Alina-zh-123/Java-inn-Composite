@@ -1,0 +1,11 @@
+23:59:15.133 [main] DEBUG com.zhilyuk.task2.composite.TextComposite - TextComponent 'b' added
+23:59:15.133 [main] DEBUG com.zhilyuk.task2.composite.TextComposite - TextComponent 'e' added
+23:59:15.133 [main] INFO  com.zhilyuk.task2.parser.TextParserChar - Text parsed into '2' chars
+23:59:15.133 [main] DEBUG com.zhilyuk.task2.composite.TextComposite - TextComponent 'be' added
+23:59:15.133 [main] INFO  com.zhilyuk.task2.parser.TextParserWord - Text parsed into '1' words
+23:59:15.133 [main] DEBUG com.zhilyuk.task2.composite.TextComposite - TextComponent 'be' added
+23:59:15.133 [main] DEBUG com.zhilyuk.task2.parser.TextParserWord - Start parsing text into words
+23:59:15.133 [main] DEBUG com.zhilyuk.task2.parser.TextParserChar - Start parsing text into chars
+23:59:15.133 [main] DEBUG com.zhilyuk.task2.composite.TextComposite - TextComponent 'o' added
+23:59:15.133 [main] DEBUG com.zhilyuk.task2.composite.TextComposite - TextComponent 'f' added
+23:59:15.133 [main] INFO  com.zhilyuk.task2.parser.TextParserChar - Text parsed into '2' chars

@@ -1,0 +1,10 @@
+23:59:15.180 [main] DEBUG com.zhilyuk.task2.composite.TextComposite - TextComponent 's' added
+23:59:15.180 [main] INFO  com.zhilyuk.task2.parser.TextParserChar - Text parsed into '3' chars
+23:59:15.180 [main] DEBUG com.zhilyuk.task2.composite.TextComposite - TextComponent 'its' added
+23:59:15.180 [main] INFO  com.zhilyuk.task2.parser.TextParserWord - Text parsed into '1' words
+23:59:15.180 [main] DEBUG com.zhilyuk.task2.composite.TextComposite - TextComponent 'its' added
+23:59:15.180 [main] INFO  com.zhilyuk.task2.parser.TextParserLexeme - Text parsed into '18' lexemes
+23:59:15.180 [main] DEBUG com.zhilyuk.task2.composite.TextComposite - TextComponent 'Itisanestablishedfactthatareaderwillbeofapagewhenlookingatits' added
+23:59:15.180 [main] INFO  com.zhilyuk.task2.parser.TextParserSentence - Text parsed into '1' sentences
+23:59:15.180 [main] DEBUG com.zhilyuk.task2.composite.TextComposite - TextComponent 'Itisanestablishedfactthatareaderwillbeofapagewhenlookingatits ' added
+23:59:15.180 [main] DEBUG com.zhilyuk.task2.parser.TextParserSentence - Start parsing text into sentences

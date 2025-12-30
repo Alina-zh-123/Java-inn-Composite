@@ -1,14 +1,13 @@
-package com.zhilyuk.task2.parser.impl;
+package com.zhilyuk.task2.parser;
 
 import com.zhilyuk.task2.composite.TextComposite;
 import com.zhilyuk.task2.composite.TextType;
-import com.zhilyuk.task2.parser.TextParser;
 import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 
-public class TextParserLexemeImpl implements TextParser {
+public class TextParserLexeme extends AbstractTextParser{
     private static final Logger logger = LogManager.getLogger();
-    private final TextParser successor = new TextParserWordImpl();
+    private final AbstractTextParser successor = new TextParserWord();
     private static final String LEXEME_REGEX = "\\s+";
 
     @Override

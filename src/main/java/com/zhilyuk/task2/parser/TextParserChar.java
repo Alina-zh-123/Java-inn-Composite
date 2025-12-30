@@ -1,13 +1,12 @@
-package com.zhilyuk.task2.parser.impl;
+package com.zhilyuk.task2.parser;
 
 import com.zhilyuk.task2.composite.TextComposite;
 import com.zhilyuk.task2.composite.TextCompositeLeaf;
 import com.zhilyuk.task2.composite.TextType;
-import com.zhilyuk.task2.parser.TextParser;
 import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 
-public class TextParserCharImpl implements TextParser {
+public class TextParserChar extends AbstractTextParser {
     private static final Logger logger = LogManager.getLogger();
     public TextComposite textParse(String text) {
         logger.debug("Start parsing text into chars");

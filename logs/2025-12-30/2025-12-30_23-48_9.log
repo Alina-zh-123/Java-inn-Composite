@@ -1,0 +1,11 @@
+23:48:56.928 [main] DEBUG com.zhilyuk.task2.composite.TextComposite - TextComponent 'layout' added
+23:48:56.932 [main] DEBUG com.zhilyuk.task2.parser.TextParserLexeme - Start parsing text into lexemes
+23:48:56.932 [main] INFO  com.zhilyuk.task2.parser.TextParserLexeme - Text parsed into '0' lexemes
+23:48:56.932 [main] DEBUG com.zhilyuk.task2.composite.TextComposite - TextComponent '' added
+23:48:56.932 [main] INFO  com.zhilyuk.task2.parser.TextParserSentence - Text parsed into '2' sentences
+23:48:56.932 [main] DEBUG com.zhilyuk.task2.composite.TextComposite - TextComponent 'layout  ' added
+23:48:56.932 [main] DEBUG com.zhilyuk.task2.parser.TextParserSentence - Start parsing text into sentences
+23:48:56.932 [main] DEBUG com.zhilyuk.task2.parser.TextParserLexeme - Start parsing text into lexemes
+23:48:56.932 [main] DEBUG com.zhilyuk.task2.parser.TextParserWord - Start parsing text into words
+23:48:56.932 [main] DEBUG com.zhilyuk.task2.parser.TextParserChar - Start parsing text into chars
+23:48:56.932 [main] INFO  com.zhilyuk.task2.parser.TextParserChar - Text parsed into '0' chars

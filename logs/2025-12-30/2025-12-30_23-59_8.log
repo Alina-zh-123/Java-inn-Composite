@@ -1,0 +1,11 @@
+23:59:15.180 [main] DEBUG com.zhilyuk.task2.parser.TextParserLexeme - Start parsing text into lexemes
+23:59:15.197 [main] DEBUG com.zhilyuk.task2.parser.TextParserWord - Start parsing text into words
+23:59:15.197 [main] DEBUG com.zhilyuk.task2.parser.TextParserChar - Start parsing text into chars
+23:59:15.197 [main] DEBUG com.zhilyuk.task2.composite.TextComposite - TextComponent 'l' added
+23:59:15.197 [main] DEBUG com.zhilyuk.task2.composite.TextComposite - TextComponent 'a' added
+23:59:15.197 [main] DEBUG com.zhilyuk.task2.composite.TextComposite - TextComponent 'y' added
+23:59:15.197 [main] DEBUG com.zhilyuk.task2.composite.TextComposite - TextComponent 'o' added
+23:59:15.197 [main] DEBUG com.zhilyuk.task2.composite.TextComposite - TextComponent 'u' added
+23:59:15.197 [main] DEBUG com.zhilyuk.task2.composite.TextComposite - TextComponent 't' added
+23:59:15.197 [main] DEBUG com.zhilyuk.task2.composite.TextComposite - TextComponent '.' added
+23:59:15.197 [main] INFO  com.zhilyuk.task2.parser.TextParserChar - Text parsed into '7' chars
